@@ -1,0 +1,7 @@
+{
+  "name": "astro-dup-routes-repro",
+  "type": "module",
+  "private": true,
+  "scripts": { "build": "astro build" },
+  "dependencies": { "astro": "7.5.1", "@astrojs/cloudflare": "latest" }
+}
